@@ -3,7 +3,7 @@ import { defineConfig } from "vite";
 
 export default defineConfig(async (env) => {
   const config = await lovableDefineConfig({
-    nitro: { preset: "netlify" },
+    nitro: { preset: "vercel" },
     tanstackStart: {
       server: { entry: "server" },
     },
